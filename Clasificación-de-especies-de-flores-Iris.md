@@ -32,16 +32,12 @@ Scrum es un marco ágil de desarrollo de software que se basa en un conjunto de 
 
 ## Uso de Scrum en este proyecto
 
-En este proyecto, se utilizó Scrum para organizar el trabajo y garantizar que se completara de manera eficiente y eficaz. Las ceremonias de Scrum utilizadas fueron:
+En este proyecto, se utilizará Scrum para organizar el trabajo y garantizar que se complete de manera eficiente y lo más eficaz posible.
 
-* **Sprint Planning:** Se utilizó para definir el trabajo que se realizaría durante cada sprint.
-* **Daily Scrum:** Se utilizó para revisar el progreso del proyecto y abordar cualquier obstáculo que pudiera estar impidiendo el progreso.
-* **Sprint Review:** Se utilizó para presentar el trabajo completado al cliente.
-* **Sprint Retrospective:** Se utilizó para reflexionar sobre el sprint anterior y identificar oportunidades de mejora.
+# Resultados esperados
 
-# Resultados
+Se espera que el modelo de aprendizaje automático desarrollado en este proyecto pueda clasificar las especies de flores Iris con una precisión superior al 95%. El modelo también debe ser eficiente, con un tiempo de clasificación de menos de un segundo por flor.
 
-El modelo de aprendizaje automático desarrollado en este proyecto logró una precisión del 97% en la clasificación de las especies de flores Iris. Además, demostró ser eficiente, con un tiempo de clasificación de menos de un segundo por flor.
 
 # Aplicaciones
 
