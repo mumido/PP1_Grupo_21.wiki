@@ -49,4 +49,4 @@ El modelo desarrollado en este proyecto podría tener diversas aplicaciones, ent
 
 # Conclusiones
 
-Este proyecto ha demostrado que es posible desarrollar un modelo de aprendizaje automático que pueda clasificar las especies de flores Iris con alta precisión y eficiencia. El impacto potencial en el campo de la botánica y la horticultura es significativo, y abre nuevas posibilidades para la identificación y clasificación de especies de plantas.
+Este proyecto demuestra que es posible desarrollar un modelo de aprendizaje automático que pueda clasificar las especies de flores Iris con alta precisión y eficiencia. El impacto potencial en el campo de la botánica y la horticultura es significativo, y abre nuevas posibilidades para la identificación y clasificación de especies de plantas.
